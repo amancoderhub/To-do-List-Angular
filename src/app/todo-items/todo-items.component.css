@@ -1,0 +1,81 @@
+.todo-container {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f3eeee;
+  border-radius: 8px;
+  font-family: sans-serif;
+  text-align: center;
+}
+.todo-container h1 {
+  color: #333333;
+  margin-bottom: 35px;
+  font-size: 2rem;
+}
+
+.todo-form {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.todo-input,
+.todo-select,
+.todo-btn {
+  height: 40px;
+  padding: 0 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.todo-input {
+  flex: 2;
+  border: 2px solid #e0e0e0;
+  outline: none;
+}
+
+.todo-input:focus {
+  border-color: #007bff;
+}
+
+.todo-select {
+  flex: 1;
+  border: 2px solid #e0e0e0;
+  background-color: #ffffff;
+  color: #495057;
+  cursor: pointer;
+}
+
+.todo-select:focus {
+  border-color: #007bff;
+}
+
+.todo-btn {
+  flex: 1;
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.todo-btn:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 480px) {
+  .todo-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .todo-input,
+  .todo-select,
+  .todo-btn {
+    width: 100%;
+  }
+}
+

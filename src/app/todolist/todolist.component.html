@@ -1,0 +1,25 @@
+<div *ngIf="todos.length > 0" class="main-container">
+  <table >
+    <thead>
+      <tr>
+        <th>Sr.No</th>
+        <th>Task</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of todos; let i = index">
+        <td>{{ i + 1 }}</td>
+        <td>{{ item.task }}</td>
+        <td>{{ item.status }}</td>
+        <td>
+          <button *ngIf="item.status !== 'Completed'" (click)="completeTodo(item.id)"> Complete </button>
+          <button (click)="editTodo(item.id)"> Edit </button>
+          <button (click)="deleteTodo(item.id)"> Delete </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>

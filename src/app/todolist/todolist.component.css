@@ -1,0 +1,36 @@
+
+.main-container{
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f3eeee;
+  border-radius: 8px;
+  font-family: sans-serif;
+  text-align: center;
+}  
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+thead, tbody{
+  flex: 1;
+  border: 2px solid #e0e0e0;
+  background-color: #ffffff;
+  color: #4c535a;
+}
+th, td{
+    padding: 10px;
+    border: 1px solid rgb(179, 158, 158);
+}
+.btn-more{
+  flex: 1;
+  background-color: #df3e3e;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,17 @@
+<div class="todo-container">
+
+  <h1>Todo List</h1>
+  <div class="todo-form">
+    <input [(ngModel)]="newTaskName"  class="todo-input" type="text" placeholder="Enter Task" />
+    <select [(ngModel)]="newStatus" class="todo-select" >
+      <option value="">Select</option>
+      <option value="Pending">Pending</option>
+      <option value="Completed">Completed</option>
+    </select>
+
+    <button id="addBtn" class="todo-btn" (click)="addTodo()">Add Task</button>
+  </div>
+  <app-todolist [todos]="Todo" (deleteEvent) = "deleteTodo($event)" (completeEvent)= "completeTodo($event)"  (editEvent)="editTodo($event)"></app-todolist>
+  
+
+</div>
